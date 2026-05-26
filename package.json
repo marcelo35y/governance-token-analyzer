@@ -1,0 +1,12 @@
+{
+  "name": "governance-token-analyzer",
+  "version": "1.0.0",
+  "description": "Governance Token Analyzer",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "jest --coverage"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
